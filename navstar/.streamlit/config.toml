@@ -1,0 +1,60 @@
+# Streamlit Configuration for EV Route Planner
+# Place this file in: .streamlit/config.toml
+
+[server]
+# Disable CORS for local development
+enableCORS = false
+enableXsrfProtection = false
+
+# Server settings
+port = 8501
+headless = false
+maxUploadSize = 200
+
+# File watching
+fileWatcherType = "auto"
+
+[browser]
+# Disable usage statistics
+gatherUsageStats = false
+
+# Server address
+serverAddress = "localhost"
+
+[client]
+# Show detailed errors for debugging
+showErrorDetails = true
+
+# Toolbar configuration
+toolbarMode = "minimal"
+
+# Sidebar navigation
+showSidebarNavigation = true
+
+[theme]
+# Color scheme - Modern blue theme
+primaryColor = "#6495ED"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7FA"
+textColor = "#262730"
+font = "sans serif"
+
+[runner]
+# Enable magic commands
+magicEnabled = true
+
+# Fast reruns for better performance
+fastReruns = true
+
+# Fix matplotlib compatibility
+fixMatplotlib = true
+
+[logger]
+# Logging configuration
+level = "info"
+messageFormat = "%(asctime)s %(message)s"
+
+[deprecation]
+# Disable deprecation warnings
+showfileUploaderEncoding = false
+showPyplotGlobalUse = false

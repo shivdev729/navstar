@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.24607467651369,
+          28.631390771473765
+        ]
+      },
+      "properties": {
+        "name": "Central Mall Charging Hub",
+        "power_kw": 150,
+        "available": true,
+        "user_contributed": true,
+        "notes": "",
+        "id": "d4eb0fea-9bbb-4127-b36b-cc8fcc69f1c6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.21860885620119,
+          28.609390540801474
+        ]
+      },
+      "properties": {
+        "name": "MG road station",
+        "power_kw": 22,
+        "available": true,
+        "user_contributed": true,
+        "notes": "Near MG Road",
+        "id": "186f41ec-4002-4698-9238-6156c765e07d"
+      }
+    }
+  ]
+}

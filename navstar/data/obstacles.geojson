@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.26,
+          28.59
+        ]
+      },
+      "properties": {
+        "radius_km": 0.3,
+        "description": "Construction Zone"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.18,
+          28.53
+        ]
+      },
+      "properties": {
+        "radius_km": 0.5,
+        "description": "Road Repair"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.33,
+          28.57
+        ]
+      },
+      "properties": {
+        "radius_km": 0.2,
+        "description": "Traffic Incident"
+      }
+    }
+  ]
+}
