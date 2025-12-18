@@ -1,0 +1,31 @@
+{
+  "charging_stations": [
+    {
+      "id": "d4eb0fea-9bbb-4127-b36b-cc8fcc69f1c6",
+      "name": "Central Mall Charging Hub",
+      "latitude": 28.631390771473765,
+      "longitude": 77.24607467651369,
+      "power_kw": 150,
+      "notes": "",
+      "contributed_at": "2025-12-13T14:30:48.786841",
+      "type": "charging_station",
+      "status": "active"
+    },
+    {
+      "id": "186f41ec-4002-4698-9238-6156c765e07d",
+      "name": "MG road station",
+      "latitude": 28.609390540801474,
+      "longitude": 77.21860885620119,
+      "power_kw": 22,
+      "notes": "Near MG Road",
+      "contributed_at": "2025-12-14T15:39:01.092200",
+      "type": "charging_station",
+      "status": "active"
+    }
+  ],
+  "obstacles": [],
+  "metadata": {
+    "last_updated": "2025-12-18T15:47:01.665998",
+    "total_contributions": 2
+  }
+}
